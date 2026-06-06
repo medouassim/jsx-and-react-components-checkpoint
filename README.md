@@ -1,16 +1,28 @@
-# React + Vite
+React Product Card
+A responsive product card built with React and Tailwind CSS.
+Features
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Product data stored in a separate product.js file and imported across components
+Four isolated components: Name, Price, Description, and Image
+Card layout styled with Tailwind CSS
+Conditional greeting that displays the user's name or "Hello, there!" if no name is provided
+Avatar image displayed only when a name is set
 
-Currently, two official plugins are available:
+Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React
+Vite
+Tailwind CSS v4
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Project Structure
+src/
+├── App.jsx
+├── product.js
+└── components/
+    ├── Name.jsx
+    ├── Price.jsx
+    ├── Description.jsx
+    └── Image.jsx
+Getting Started
+bashnpm install
+npm run dev
