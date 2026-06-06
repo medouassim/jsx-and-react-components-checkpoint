@@ -23,6 +23,8 @@ src/
     ├── Price.jsx
     ├── Description.jsx
     └── Image.jsx
+    └── Button.jsx
+
 Getting Started
 bashnpm install
 npm run dev
